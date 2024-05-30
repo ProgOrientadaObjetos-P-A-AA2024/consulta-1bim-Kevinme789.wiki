@@ -1,4 +1,4 @@
-## Clases en Python
+# Clases en Python
 Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nuevas instancias de ese tipo. Cada instancia de clase puede tener atributos adjuntos para mantener su estado. Las instancias de clase también pueden tener métodos (definidos por su clase) para modificar su estado.
 
 Comparado con otros lenguajes de programación, el mecanismo de clases de Python agrega clases con un mínimo de nuevas sintaxis y semánticas.
@@ -18,7 +18,7 @@ Se podría decir que toda clase tiene un constructor, que recibe unos parámetro
 A parte de atributos y el constructor, toda clase tiene un conjunto de funciones o métodos que realizan diferentes funcionalidades. Creamos la funcion1()
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Metodos1.png)
-## Objetos en Python
+# Objetos en Python
 ### Crear objeto
 A diferencia de la clase, un objeto define una clase particular, con unos atributos particulares para ese objeto. Es decir, el objeto es la instancia de la clase. Se puede crear usando () sobre la clase y pasando los argumentos de entrada separados por ,.
 
@@ -30,7 +30,7 @@ Una vez tenemos el objeto mi_clase, podemos acceder a todo su contenido, tanto m
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Atributo1.png)
 
-## Listas en Python
+# Listas en Python
 
 Las listas en Python son un tipo de dato que permite almacenar datos de cualquier tipo. Son mutables y dinámicas, lo cual es la principal diferencia con los sets y las tuplas.
 
@@ -57,7 +57,7 @@ Algunas propiedades de las listas:
 * Son mutables, ya que sus elementos pueden ser modificados.
 * Son dinámicas, ya que se pueden añadir o eliminar elementos.
 
-## Tupla
+# Tupla
 
 Las tuplas en Python son un tipo o estructura de datos que permite almacenar datos de una manera muy parecida a las listas, con la salvedad de que son inmutables
 
@@ -81,7 +81,7 @@ Al igual que las listas, las tuplas también pueden ser anidadas.
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/tupla4png)
 
-## Bibliografia
+# Bibliografia
 yacklyon. (2019, 2 octubre). CURSO de PYTHON 2020 🐍 CLASES y OBJETOS i [Vídeo]. YouTube. https://www.youtube.com/watch?v=xOhz-8PZmw0
 
 yacklyon. (2019, octubre 3). CURSO de PYTHON 2020 🐍 CLASES y OBJETOS II [Vídeo]. YouTube. https://www.youtube.com/watch?v=-zL3J0haQ2I
