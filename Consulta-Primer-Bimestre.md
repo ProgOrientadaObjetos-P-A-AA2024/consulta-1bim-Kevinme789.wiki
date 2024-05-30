@@ -12,4 +12,6 @@ yacklyon. (2019, 2 octubre). CURSO de PYTHON 2020 🐍 CLASES y OBJETOS i [Víde
 
 yacklyon. (2019, octubre 3). CURSO de PYTHON 2020 🐍 CLASES y OBJETOS II [Vídeo]. YouTube. https://www.youtube.com/watch?v=-zL3J0haQ2I
 
+yacklyon. (2019c, octubre 17). CURSO de PYTHON 2020 🐍 CONSTRUCTORES [Vídeo]. YouTube. https://www.youtube.com/watch?v=ElObT5rOx2M
+
 9. Clases. (s. f.). Python Documentation. https://docs.python.org/es/3/tutorial/classes.html
