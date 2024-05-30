@@ -9,7 +9,7 @@ Crear una clase en Python se puede hacer en tan sólo dos líneas de código hac
 Podemos añadir algún atributo de clase. En este caso tenemos atributos generales que pertenecen a la clase y no a la instancia.
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Atributo1.png)
-## Constructores en Python
+# Constructores en Python
 ### Añadir constructor a la clase
 Se podría decir que toda clase tiene un constructor, que recibe unos parámetros de entrada cuando el objeto es creado. Creamos por lo tanto el constructor __init__. Nótese la diferencia entre atributo1 y argumento1 (pista, atributo de clase vs instancia).
 
