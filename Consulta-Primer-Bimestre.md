@@ -30,6 +30,37 @@ Una vez tenemos el objeto mi_clase, podemos acceder a todo su contenido, tanto m
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Atributo1.png)
 
+## Listas en Python
+
+Las listas en Python son un tipo de dato que permite almacenar datos de cualquier tipo. Son mutables y dinámicas, lo cual es la principal diferencia con los sets y las tuplas.
+
+### Crear listas Python
+
+Las listas en Python son uno de los tipos o estructuras de datos más versátiles del lenguaje, ya que permiten almacenar un conjunto arbitrario de datos. Es decir, podemos guardar en ellas prácticamente lo que sea. Si vienes de otros lenguajes de programación, se podría decir que son similares a los arrays.
+
+#Imagelista1
+
+También se puede crear usando list y pasando un objeto iterable.
+
+#Imagelista2
+
+Una lista sea crea con [] separando sus elementos con comas ,. Una gran ventaja es que pueden almacenar tipos de datos distintos.
+
+#Imagelista3
+
+Algunas propiedades de las listas:
+
+* Son ordenadas, mantienen el orden en el que han sido definidas
+* Pueden ser formadas por tipos arbitrarios
+* Pueden ser indexadas con [i].
+* Se pueden anidar, es decir, meter una dentro de la otra.
+* Son mutables, ya que sus elementos pueden ser modificados.
+* Son dinámicas, ya que se pueden añadir o eliminar elementos.
+
+## Tupla
+
+Las tuplas en Python son un tipo o estructura de datos que permite almacenar datos de una manera muy parecida a las listas, con la salvedad de que son inmutables
+
 ## Bibliografia
 yacklyon. (2019, 2 octubre). CURSO de PYTHON 2020 🐍 CLASES y OBJETOS i [Vídeo]. YouTube. https://www.youtube.com/watch?v=xOhz-8PZmw0
 
@@ -40,3 +71,5 @@ yacklyon. (2019c, octubre 17). CURSO de PYTHON 2020 🐍 CONSTRUCTORES [Vídeo].
 9. Clases. (s. f.). Python Documentation. https://docs.python.org/es/3/tutorial/classes.html
 
 📗 Crear clase. (s. f.). El Libro de Python. https://ellibrodepython.com/crear-clase-python
+
+📗 Listas en Python. (s. f.). El Libro de Python. https://ellibrodepython.com/listas-en-python
