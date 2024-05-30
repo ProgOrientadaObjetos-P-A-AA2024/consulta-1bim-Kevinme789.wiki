@@ -23,7 +23,9 @@ A parte de atributos y el constructor, toda clase tiene un conjunto de funciones
 A diferencia de la clase, un objeto define una clase particular, con unos atributos particulares para ese objeto. Es decir, el objeto es la instancia de la clase. Se puede crear usando () sobre la clase y pasando los argumentos de entrada separados por ,.
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/objeto1.png)
+
 ###Acceder a métodos y atributos
+
 Una vez tenemos el objeto mi_clase, podemos acceder a todo su contenido, tanto métodos como atributos de clase o de instancia. Simplemente hay que usar el objeto . y el método o atributo.
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Atributo1.png)
