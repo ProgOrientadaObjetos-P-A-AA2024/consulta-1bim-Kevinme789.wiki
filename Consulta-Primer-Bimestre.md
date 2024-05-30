@@ -4,7 +4,7 @@ Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nue
 Comparado con otros lenguajes de programación, el mecanismo de clases de Python agrega clases con un mínimo de nuevas sintaxis y semánticas.
 ### Crear clase Python
 Crear una clase en Python se puede hacer en tan sólo dos líneas de código haciendo uso de la palabra class. 
-#Image Clase1
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Clase1.png)
 ### Añadir atributos a la clase
 Podemos añadir algún atributo de clase. En este caso tenemos atributos generales que pertenecen a la clase y no a la instancia.
 #Image Atributo 1
