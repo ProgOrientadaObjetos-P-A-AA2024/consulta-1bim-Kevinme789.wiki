@@ -2,8 +2,11 @@
 Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nuevas instancias de ese tipo. Cada instancia de clase puede tener atributos adjuntos para mantener su estado. Las instancias de clase también pueden tener métodos (definidos por su clase) para modificar su estado.
 
 Comparado con otros lenguajes de programación, el mecanismo de clases de Python agrega clases con un mínimo de nuevas sintaxis y semánticas.
-### Sintaxis de definición de clases
-La forma más sencilla de definición de una clase se ve así:
+### Crear clase Python
+Crear una clase en Python se puede hacer un tan sólo dos líneas de código haciendo uso de la palabra class. Ej:
+
+class MiClase:
+    pass
 
 
 
