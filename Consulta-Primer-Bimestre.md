@@ -3,12 +3,26 @@ Al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nue
 
 Comparado con otros lenguajes de programación, el mecanismo de clases de Python agrega clases con un mínimo de nuevas sintaxis y semánticas.
 ### Crear clase Python
-Crear una clase en Python se puede hacer un tan sólo dos líneas de código haciendo uso de la palabra class. Ej:
+Crear una clase en Python se puede hacer en tan sólo dos líneas de código haciendo uso de la palabra class. 
+#Image Clase1
+### Añadir atributos a la clase
+Podemos añadir algún atributo de clase. En este caso tenemos atributos generales que pertenecen a la clase y no a la instancia.
+#Image Atributo 1
+## Constructores en Python
+### Añadir constructor a la clase
+Se podría decir que toda clase tiene un constructor, que recibe unos parámetros de entrada cuando el objeto es creado. Creamos por lo tanto el constructor __init__. Nótese la diferencia entre atributo1 y argumento1 (pista, atributo de clase vs instancia).
+#Image constructor1
+### Añadir métodos a la clase
+A parte de atributos y el constructor, toda clase tiene un conjunto de funciones o métodos que realizan diferentes funcionalidades. Creamos la funcion1()
+#Image Metodos1
+## Objetos en Python
+### Crear objeto
+A diferencia de la clase, un objeto define una clase particular, con unos atributos particulares para ese objeto. Es decir, el objeto es la instancia de la clase. Se puede crear usando () sobre la clase y pasando los argumentos de entrada separados por ,.
 
-class MiClase:
-    pass
-
-
+#Image objeto1
+###Acceder a métodos y atributos
+Una vez tenemos el objeto mi_clase, podemos acceder a todo su contenido, tanto métodos como atributos de clase o de instancia. Simplemente hay que usar el objeto . y el método o atributo.
+#Image atributo1
 
 ## Bibliografia
 yacklyon. (2019, 2 octubre). CURSO de PYTHON 2020 🐍 CLASES y OBJETOS i [Vídeo]. YouTube. https://www.youtube.com/watch?v=xOhz-8PZmw0
