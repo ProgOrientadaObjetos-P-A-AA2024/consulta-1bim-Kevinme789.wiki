@@ -38,15 +38,15 @@ Las listas en Python son un tipo de dato que permite almacenar datos de cualquie
 
 Las listas en Python son uno de los tipos o estructuras de datos más versátiles del lenguaje, ya que permiten almacenar un conjunto arbitrario de datos. Es decir, podemos guardar en ellas prácticamente lo que sea. Si vienes de otros lenguajes de programación, se podría decir que son similares a los arrays.
 
-#Imagelista1
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/lista1.png)
 
 También se puede crear usando list y pasando un objeto iterable.
 
-#Imagelista2
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/lista2.png)
 
 Una lista sea crea con [] separando sus elementos con comas ,. Una gran ventaja es que pueden almacenar tipos de datos distintos.
 
-#Imagelista3
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/lista3.png)
 
 Algunas propiedades de las listas:
 
@@ -61,6 +61,26 @@ Algunas propiedades de las listas:
 
 Las tuplas en Python son un tipo o estructura de datos que permite almacenar datos de una manera muy parecida a las listas, con la salvedad de que son inmutables
 
+### Crear tupla Python
+
+Las tuplas en Python o tuples son muy similares a las listas, pero con dos diferencias. Son inmutables, lo que significa que no pueden ser modificadas una vez declaradas, y en vez de inicializarse con corchetes se hace con (). Dependiendo de lo que queramos hacer, las tuplas pueden ser más rápidas.
+
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/tupla1.png)
+
+También pueden declararse sin (), separando por , todos sus elementos.
+
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/tupla2.png)
+
+### Operaciones con tuplas
+
+Como hemos comentado, las tuplas son tipos inmutables, lo que significa que una vez asignado su valor, no puede ser modificado. Si se intenta, tendremos un TypeError.
+
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/Tupla3.png)
+
+Al igual que las listas, las tuplas también pueden ser anidadas.
+
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/116e2a5d95fac481a10ecd4671908ee70c992199/Imagenes/tupla4png)
+
 ## Bibliografia
 yacklyon. (2019, 2 octubre). CURSO de PYTHON 2020 🐍 CLASES y OBJETOS i [Vídeo]. YouTube. https://www.youtube.com/watch?v=xOhz-8PZmw0
 
@@ -73,3 +93,5 @@ yacklyon. (2019c, octubre 17). CURSO de PYTHON 2020 🐍 CONSTRUCTORES [Vídeo].
 📗 Crear clase. (s. f.). El Libro de Python. https://ellibrodepython.com/crear-clase-python
 
 📗 Listas en Python. (s. f.). El Libro de Python. https://ellibrodepython.com/listas-en-python
+
+📙 Tuplas en Python. (s. f.). El Libro de Python. https://ellibrodepython.com/tuplas-python
