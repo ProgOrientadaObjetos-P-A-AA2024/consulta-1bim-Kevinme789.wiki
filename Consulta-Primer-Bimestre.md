@@ -16,6 +16,7 @@ Se podría decir que toda clase tiene un constructor, que recibe unos parámetro
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/constructor1.png)
 ### Añadir métodos a la clase
 A parte de atributos y el constructor, toda clase tiene un conjunto de funciones o métodos que realizan diferentes funcionalidades. Creamos la funcion1()
+
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Metodos1.png)
 ## Objetos en Python
 ### Crear objeto
@@ -24,6 +25,7 @@ A diferencia de la clase, un objeto define una clase particular, con unos atribu
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/objeto1.png)
 ###Acceder a métodos y atributos
 Una vez tenemos el objeto mi_clase, podemos acceder a todo su contenido, tanto métodos como atributos de clase o de instancia. Simplemente hay que usar el objeto . y el método o atributo.
+
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Kevinme789/blob/f144e16d41f275f24e1b49f5c010256e6e0642b9/Imagenes/Atributo1.png)
 
 ## Bibliografia
